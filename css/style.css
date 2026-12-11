@@ -2258,17 +2258,28 @@ header {
 /* DBR Product Banner Layout */
 
 .product-banner {
+    display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    gap: 50px;
+    gap: 40px;
     padding: 75px 9%;
+    box-sizing: border-box;
+    width: 100%;
+    overflow: hidden;
 }
 
 .product-banner-content {
     flex: 1;
+    min-width: 0;
+    max-width: 100%;
 }
 
+.product-banner-content h1 {
+    max-width: 100%;
+    overflow-wrap: break-word;
+    line-height: 1.2;
+}
 .product-banner-image {
     flex: 1;
     display: flex;
@@ -2320,4 +2331,205 @@ header {
 .navbar .nav-button {
     color: #0b1f33 !important;
     font-size: 15px;
+}
+/* PREMIUM DRIVES CATEGORY PAGE */
+
+#drive-categories {
+    padding: 80px 8%;
+    background: #f5f7fa;
+    text-align: center;
+}
+
+#drive-categories .section-tag {
+    color: #e9952f;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+#drive-categories h2 {
+    color: #0b1f33;
+    font-size: 32px;
+    margin-bottom: 45px;
+}
+
+#drive-categories .product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    max-width: 950px;
+    margin: auto;
+}
+
+#drive-categories .product-card {
+    background: #ffffff;
+    border: 1px solid #e3e8ee;
+    border-radius: 14px;
+    padding: 35px 30px;
+    text-align: left;
+    box-shadow: 0 8px 25px rgba(11, 31, 51, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#drive-categories .product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(11, 31, 51, 0.12);
+}
+
+#drive-categories .product-info h3 {
+    color: #0b1f33;
+    font-size: 22px;
+    margin-bottom: 14px;
+}
+
+#drive-categories .product-info p {
+    color: #647386;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+#drive-categories .product-info a {
+    display: inline-block;
+    color: #d98220;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+#drive-categories .product-info a:hover {
+    color: #0b1f33;
+}
+
+@media (max-width: 650px) {
+    #drive-categories .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #drive-categories {
+        padding: 55px 6%;
+    }
+}
+
+/* =====================================
+   LIFTMART - PREMIUM DRIVES PAGE
+===================================== */
+
+#drive-categories {
+    background: #f4f6f9;
+    padding: 90px 8%;
+    text-align: center;
+}
+
+#drive-categories .section-tag {
+    color: #e9952f;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin-bottom: 14px;
+}
+
+#drive-categories h2 {
+    color: #0b1f33;
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 55px;
+}
+
+/* Two drive options */
+
+#drive-categories .product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+#drive-categories .product-card {
+    position: relative;
+    background: #ffffff;
+    border: 1px solid #e5eaf0;
+    border-radius: 16px;
+    padding: 42px 38px;
+    min-height: 230px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 8px 30px rgba(11, 31, 51, 0.06);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+/* Orange accent */
+
+#drive-categories .product-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: #f39c35;
+}
+
+#drive-categories .product-card:hover {
+    transform: translateY(-8px);
+    border-color: #f39c35;
+    box-shadow: 0 18px 38px rgba(11, 31, 51, 0.12);
+}
+
+#drive-categories .product-info {
+    width: 100%;
+}
+
+#drive-categories .product-info h3 {
+    color: #0b1f33;
+    font-size: 23px;
+    line-height: 1.35;
+    margin-bottom: 16px;
+}
+
+#drive-categories .product-info p {
+    color: #657386;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+#drive-categories .product-info a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #d98220;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+#drive-categories .product-info a:hover {
+    color: #0b1f33;
+    gap: 13px;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+    #drive-categories {
+        padding: 65px 6%;
+    }
+
+    #drive-categories h2 {
+        font-size: 27px;
+        margin-bottom: 35px;
+    }
+
+    #drive-categories .product-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    #drive-categories .product-card {
+        padding: 32px 27px;
+        min-height: auto;
+    }
 }
