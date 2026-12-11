@@ -2533,3 +2533,661 @@ header {
         min-height: auto;
     }
 }
+/* DRIVES PAGE - COMPACT PREMIUM LAYOUT */
+
+#drive-categories {
+    background: #f5f7fa;
+    padding: 65px 20px 85px;
+    text-align: center;
+}
+
+#drive-categories h2 {
+    color: #0b1f33;
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+
+#drive-categories .product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 320px);
+    justify-content: center;
+    gap: 25px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+#drive-categories .product-card {
+    width: 100%;
+    min-height: 210px;
+    padding: 30px 25px;
+    background: #ffffff;
+    border: 1px solid #e5eaf0;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(11, 31, 51, 0.07);
+    display: flex;
+    align-items: center;
+    text-align: left;
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+#drive-categories .product-card:hover {
+    transform: translateY(-5px);
+    border-color: #f39c35;
+    box-shadow: 0 12px 25px rgba(11, 31, 51, 0.12);
+}
+
+#drive-categories .product-info h3 {
+    color: #0b1f33;
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+#drive-categories .product-info p {
+    color: #647386;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+#drive-categories .product-info a {
+    color: #d98220;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+#drive-categories .product-info a:hover {
+    color: #0b1f33;
+}
+
+@media (max-width: 700px) {
+    #drive-categories .product-grid {
+        grid-template-columns: minmax(0, 360px);
+    }
+}
+
+/* =====================================
+   LIFTMART - DRIVES PAGE DESIGN
+===================================== */
+
+.drives-banner {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 270px;
+    padding: 65px 9%;
+    background: #0b1f33;
+    box-sizing: border-box;
+}
+
+.drives-banner .product-banner-content {
+    width: 100%;
+    max-width: 760px;
+    flex: none;
+    min-width: 0;
+}
+
+.drives-banner .drives-eyebrow {
+    color: #f39c35;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.drives-banner h1 {
+    color: #ffffff;
+    font-size: clamp(34px, 5vw, 48px);
+    line-height: 1.2;
+    margin: 0 0 18px;
+    overflow-wrap: break-word;
+}
+
+.drives-banner .product-banner-content > p:last-child {
+    color: #d6e0e9;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 650px;
+}
+
+/* Categories section */
+
+.drives-categories {
+    display: block;
+    width: 100%;
+    padding: 75px 7% 90px;
+    background: #f5f7fa;
+    box-sizing: border-box;
+}
+
+.drives-heading {
+    max-width: 650px;
+    margin: 0 auto 42px;
+    text-align: center;
+}
+
+.drives-heading .section-tag {
+    color: #d98220;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.drives-heading h2 {
+    color: #0b1f33;
+    font-size: clamp(26px, 4vw, 34px);
+    margin: 0 0 14px;
+}
+
+.drives-heading > p:last-child {
+    color: #687789;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Cards */
+
+.drives-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 360px));
+    justify-content: center;
+    align-items: stretch;
+    gap: 28px;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.drives-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    min-height: 245px;
+    padding: 32px;
+    background: #ffffff;
+    border: 1px solid #e3e8ee;
+    border-radius: 12px;
+    box-sizing: border-box;
+    box-shadow: 0 7px 24px rgba(11, 31, 51, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.drives-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: #f39c35;
+    border-radius: 12px 12px 0 0;
+}
+
+.drives-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 32px rgba(11, 31, 51, 0.11);
+}
+
+.drives-number {
+    color: #e9952f;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.drives-card h3 {
+    color: #0b1f33;
+    font-size: 21px;
+    line-height: 1.4;
+    margin: 0 0 13px;
+}
+
+.drives-card p {
+    color: #687789;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0 0 24px;
+}
+
+.drives-card a {
+    color: #d98220;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    margin-top: auto;
+    transition: color 0.3s ease;
+}
+
+.drives-card a:hover {
+    color: #0b1f33;
+}
+
+/* Footer must follow the content */
+
+.drives-categories + footer {
+    position: relative;
+    clear: both;
+    width: 100%;
+    margin-top: 0;
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+    .drives-banner {
+        min-height: 230px;
+        padding: 50px 7%;
+    }
+
+    .drives-categories {
+        padding: 55px 6% 65px;
+    }
+
+    .drives-grid {
+        grid-template-columns: minmax(0, 380px);
+        gap: 22px;
+    }
+
+    .drives-card {
+        min-height: 220px;
+        padding: 28px;
+    }
+}
+/* =================================
+   LIFTMART - WHITE PREMIUM DRIVES HEADER
+================================= */
+
+.drives-banner {
+    background: #f4f6f9 !important;
+    min-height: 220px;
+    padding: 55px 9% !important;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #e1e6ec;
+    box-sizing: border-box;
+}
+
+.drives-banner .product-banner-content {
+    max-width: 850px;
+    width: 100%;
+}
+
+.drives-banner .drives-eyebrow {
+    color: #d98220 !important;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.drives-banner h1 {
+    color: #0b1f33 !important;
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 14px;
+}
+
+.drives-banner .product-banner-content > p:last-child {
+    color: #647386 !important;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: 0;
+}
+
+@media (max-width: 700px) {
+    .drives-banner {
+        min-height: 190px;
+        padding: 40px 7% !important;
+    }
+
+    .drives-banner h1 {
+        font-size: 34px;
+    }
+}
+/* DRIVES PAGE - CLEAN HEADER */
+
+.drives-banner {
+    background: #ffffff !important;
+    min-height: auto !important;
+    padding: 65px 9% 55px !important;
+    border: none !important;
+    border-bottom: 1px solid #e8edf2 !important;
+    box-sizing: border-box;
+}
+
+.drives-banner .product-banner-content {
+    max-width: 850px;
+    width: 100%;
+}
+
+.drives-banner .drives-eyebrow {
+    display: inline-block;
+    color: #d98220 !important;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.drives-banner h1 {
+    color: #0b1f33 !important;
+    font-size: clamp(38px, 4.5vw, 48px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 16px;
+}
+
+.drives-banner .product-banner-content > p:last-child {
+    color: #687789 !important;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0;
+}
+
+@media (max-width: 700px) {
+    .drives-banner {
+        padding: 45px 7% 40px !important;
+    }
+}
+
+/* =========================================
+   LIFTMART - PREMIUM INDUSTRIAL DRIVES HERO
+========================================= */
+
+.drives-banner {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    min-height: 350px;
+    padding: 70px 9% !important;
+    background:
+        radial-gradient(circle at 85% 45%, rgba(243, 156, 53, 0.16), transparent 25%),
+        linear-gradient(115deg, #071727 0%, #0b1f33 55%, #173650 100%) !important;
+    border: none !important;
+    box-sizing: border-box;
+}
+
+/* Subtle technical grid */
+.drives-banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+    background-size: 42px 42px;
+    mask-image: linear-gradient(to right, transparent, black);
+    pointer-events: none;
+}
+
+/* Decorative industrial ring */
+.drives-banner::after {
+    content: "01";
+    position: absolute;
+    right: 12%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 245px;
+    height: 245px;
+    border: 1px solid rgba(243, 156, 53, 0.35);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255,255,255,0.08);
+    font-size: 120px;
+    font-weight: 800;
+    box-shadow:
+        0 0 0 22px rgba(255,255,255,0.025),
+        0 0 0 44px rgba(255,255,255,0.02);
+    pointer-events: none;
+}
+
+.drives-banner .product-banner-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 680px;
+}
+
+.drives-banner .drives-eyebrow {
+    color: #f39c35 !important;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.drives-banner h1 {
+    color: #ffffff !important;
+    font-size: clamp(46px, 6vw, 64px);
+    font-weight: 750;
+    line-height: 1.1;
+    letter-spacing: -1.5px;
+    margin: 0 0 20px;
+}
+
+.drives-banner .product-banner-content > p:last-child {
+    color: #c4d0dc !important;
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 570px;
+    margin: 0;
+}
+
+@media (max-width: 700px) {
+    .drives-banner {
+        min-height: 290px;
+        padding: 55px 7% !important;
+    }
+
+    .drives-banner::after {
+        right: -95px;
+        width: 190px;
+        height: 190px;
+        font-size: 90px;
+        opacity: 0.6;
+    }
+
+    .drives-banner h1 {
+        font-size: 42px;
+    }
+
+    .drives-banner .product-banner-content > p:last-child {
+        font-size: 14px;
+    }
+}
+
+
+/* PREMIUM DRIVES HERO WITH PRODUCT IMAGE */
+
+.drives-banner {
+    min-height: 480px !important;
+    display: flex;
+    align-items: center;
+    padding: 75px 8% !important;
+    position: relative;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5, 20, 36, 0.97) 0%,
+            rgba(5, 20, 36, 0.88) 48%,
+            rgba(5, 20, 36, 0.30) 100%
+        ),
+        url("../images/drive-hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    border: none !important;
+    box-sizing: border-box;
+}
+
+.drives-banner .product-banner-content {
+    width: 58%;
+    max-width: 680px;
+    position: relative;
+    z-index: 2;
+}
+
+.drives-banner .drives-eyebrow {
+    color: #f39c35 !important;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.drives-banner h1 {
+    color: #ffffff !important;
+    font-size: clamp(42px, 5vw, 60px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.drives-banner .product-banner-content > p:last-child {
+    color: #e0e7ef !important;
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 550px;
+}
+
+@media (max-width: 700px) {
+    .drives-banner {
+        min-height: 370px !important;
+        padding: 55px 7% !important;
+        background-position: 65% center;
+    }
+
+    .drives-banner .product-banner-content {
+        width: 100%;
+    }
+}
+/* Drives banner corrections */
+.drives-banner {
+    background-size: 100% 100% !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+
+/* Remove unwanted 01 decoration */
+.drives-banner::before,
+.drives-banner::after {
+    content: none !important;
+    display: none !important;
+}
+.drives-banner {
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(11, 31, 51, 0.97),
+            rgba(11, 31, 51, 0.65)
+        ),
+        url("../images/drive-hero.jpg") !important;
+
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+
+/* ===== Premium touch-ups ===== */
+
+body {
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Navbar: stays on top with a glass blur */
+header, .navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(6, 20, 36, 0.8);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+/* Nav links: orange underline on hover */
+header nav a, .navbar a {
+  position: relative;
+  transition: color 0.3s;
+}
+header nav a::after, .navbar a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background: #f5a030;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s;
+}
+header nav a:hover::after, .navbar a:hover::after {
+  transform: scaleX(1);
+}
+
+/* Get Enquiry button */
+.btn, .enquiry-btn {
+  background: linear-gradient(135deg, #ffb546, #e08a14);
+  color: #1a1203;
+  font-weight: 700;
+  border-radius: 999px;
+  box-shadow: 0 8px 22px rgba(245, 160, 48, 0.35);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.btn:hover, .enquiry-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(245, 160, 48, 0.45);
+}
+
+/* Hero heading and text */
+.hero h1, .page-hero h1 {
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+.hero p, .page-hero p {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Cards: soft shadow and lift on hover */
+.card, .drive-card, .product-card {
+  border-radius: 14px;
+  box-shadow: 0 12px 32px rgba(10, 31, 51, 0.08);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+.card:hover, .drive-card:hover, .product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 28px 56px rgba(10, 31, 51, 0.15);
+}
+.hero {
+  background:
+    linear-gradient(180deg, rgba(6, 20, 36, 0.75), rgba(10, 31, 51, 0.85)),
+    url("../images/drive-hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 560px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
