@@ -1611,6 +1611,7 @@ section h2 {
 }
 /* ===== PREMIUM NAVBAR ===== */
 
+
 header {
     background: #ffffff;
     box-shadow: 0 4px 20px rgba(11, 31, 51, 0.07);
@@ -3074,6 +3075,7 @@ header {
         width: 100%;
     }
 }
+
 /* Drives banner corrections */
 .drives-banner {
     background-size: 100% 100% !important;
@@ -3101,3 +3103,23 @@ header {
     background-repeat: no-repeat !important;
 }
 
+
+/*CLAUDE CODE*/
+
+/* Drives hero: same as homepage, different image */
+.hero.hero-drive {
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(5, 20, 36, 0.96) 0%,
+            rgba(5, 20, 36, 0.82) 50%,
+            rgba(5, 20, 36, 0.35) 100%
+        ),
+        url("../images/drive-hero.jpg");
+}
+
+.logo,
+.logo a {
+    color: #ffffff;
+    text-decoration: none;
+}
