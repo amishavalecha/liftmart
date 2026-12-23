@@ -1,12 +1,12 @@
-# LiftMart – Elevator Spare Parts Website
+# iAL Elevator Spare Parts Website
 
-A responsive business website for **LiftMart**, a supplier of elevator spare parts and components.
+A responsive business website for **iAL**, a supplier of elevator spare parts and components.
 
 ## About the Project
 
-LiftMart provides elevator components and spare parts for elevator installation companies, maintenance companies, contractors and technicians.
+iAL provides elevator components and spare parts for elevator installation companies, maintenance companies, contractors and technicians.
 
-This website is being developed to establish an online presence for LiftMart and make product enquiries easier for customers in India and the UAE.
+This website is being developed to establish an online presence for iAL and make product enquiries easier for customers in the UAE.
 
 ## Features
 
@@ -16,7 +16,7 @@ This website is being developed to establish an online presence for LiftMart and
 - Product descriptions and key features
 - Product-specific FAQs
 - Enquiry form with product selection
-- India and UAE contact information
+- UAE contact information
 - WhatsApp enquiry option
 - Privacy Policy
 - Terms & Conditions
@@ -41,7 +41,7 @@ This website is being developed to establish an online presence for LiftMart and
 ## Project Structure
 
 ```text
-LiftMart-Website/
+iAL-Website/
 │
 ├── index.html
 ├── 404.html
