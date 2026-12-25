@@ -3123,3 +3123,11 @@ header {
     color: #ffffff;
     text-decoration: none;
 }
+
+.hero-slogan {
+    font-size: 22px;
+    font-weight: 600;
+    color: #f39c35;
+    letter-spacing: 1px;
+    margin: 12px 0 18px;
+}
