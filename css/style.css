@@ -3131,3 +3131,25 @@ header {
     letter-spacing: 1px;
     margin: 12px 0 18px;
 }
+/* Mobile Hero Improvements */
+@media (max-width: 768px) {
+
+    .hero .hero-slogan {
+        color: #f39c35;
+        font-size: 19px;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        margin: 12px 0 18px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+        line-height: 1.2;
+    }
+
+    .hero-description {
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+}
